@@ -1,0 +1,22 @@
+[package]
+name = "hr"
+version = "0.1.0"
+edition = "2024"
+description = "Generate ROS 2 (ament_cmake) packages with ready-to-use node templates"
+license = "Apache-2.0"
+
+[dependencies]
+
+[package.metadata.deb]
+maintainer = "motii<default270robo@gmail.com>"
+depends = "$auto"
+extended-description = """
+ROS 2 (ament_cmake) パッケージの package.xml と CMakeLists.txt を
+生成するコマンドラインツールです。詳細な使い方はGitHubを参照してください。
+"""
+section = "utility"
+priority = "optional"
+
+assets = [
+    ["target/release/hr", "usr/bin/hr", "755"],
+]
